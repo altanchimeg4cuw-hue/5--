@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="mn"><head><meta charset="utf-8"><title>5-р анги · Шалгалтын бэлтгэл</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f7f5ef;--card:#fff;--tx:#1f2a37;--mut:#6b7280;--ac:#2f6f5e;--acx:#fff;--bd:#e3dfd2;--bad:#b3261e;--ok:#1b7a3d}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#16191c;--card:#20252a;--tx:#e8ebee;--mut:#9aa3ad;--ac:#5fb59d;--acx:#0f1a16;--bd:#333a41;--bad:#ff8a80;--ok:#6fd08c}}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:16px}
+h1{font-size:22px;margin:4px 0 12px}h2{font-size:18px;margin:0 0 10px}
+nav{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}
+button,.tab{font:inherit;border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:8px 14px;border-radius:8px;cursor:pointer}
+button.p,.tab.on{background:var(--ac);color:var(--acx);border-color:var(--ac)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin-bottom:12px}
+input[type=text],input[type=number],select{font:inherit;padding:8px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx);max-width:100%}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.chip{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--bd);border-radius:999px;padding:4px 12px;cursor:pointer}
+.q{padding:10px 0;border-bottom:1px dashed var(--bd)}.q:last-child{border:0}
+.q .t{font-size:12px;color:var(--mut)}
+.ok{color:var(--ok)}.bad{color:var(--bad)}
+.bar{height:10px;background:var(--bd);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ac)}
+.opt{display:block;margin:3px 0}
+table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid var(--bd);padding:6px;text-align:left;font-size:14px}
+.sc{overflow-x:auto}.hide{display:none}.note{color:var(--mut);font-size:13px}
+.line{display:inline-block;border-bottom:1px solid var(--tx);width:110px}
+.psg{background:var(--bg);border-left:4px solid var(--ac);padding:10px 12px;margin:6px 0 10px;border-radius:6px}
+svg{color:var(--tx)}
+.hero{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 22%,var(--card)),var(--card));border:1px solid var(--bd);border-radius:16px;padding:16px 20px;margin-bottom:14px}.hero h1{margin:0 0 4px;font-size:24px}.hero p{margin:0;color:var(--mut);font-size:14px;max-width:360px}.hero svg{max-width:100%;height:auto}
+@media print{body{background:#fff;color:#000}nav,.noprint,#top{display:none!important}.card{border:0;padding:0}.q{break-inside:avoid;border-color:#999}.pr .ans{display:none}.pr.key .ans{display:block}.pr .line{display:inline-block}}
+</style></head><body><main>
+<div id="top"><div class="hero"><div><h1>📚 5-р ангийн шалгалтын бэлтгэл</h1><p>Улсын шалгалтын даалгавар · Цахимаар бөглөх · Хэвлэх · Дүн багшид очно · Алдсан сэдвээр давтлага</p></div>
+<svg viewBox="0 0 240 150" width="240" fill="none" stroke-width="1.5" stroke-linejoin="round" aria-label="Сургалтын зураг" style="stroke:var(--tx)">
+<circle cx="195" cy="34" r="17" fill="#f2b84b" stroke="none"/>
+<path d="M0 122 L48 62 L84 104 L122 52 L176 122 Z" fill="var(--ac)" opacity=".35" stroke="none"/>
+<path d="M58 122 L108 78 L160 122 Z" fill="var(--ac)" opacity=".55" stroke="none"/>
+<rect x="0" y="120" width="240" height="30" fill="var(--ac)" opacity=".25" stroke="none"/>
+<path d="M150 96 L176 74 L202 96 Z" fill="#e8e2d0"/><rect x="154" y="96" width="44" height="24" fill="#fff"/><rect x="170" y="106" width="10" height="14" fill="#c0583a"/><circle cx="176" cy="74" r="3" fill="#fff"/>
+<path d="M24 134 L68 127 L68 103 L24 110 Z" fill="#fff"/><path d="M68 127 L112 134 L112 110 L68 103 Z" fill="#fff"/><path d="M32 115 L60 111 M32 121 L60 117 M76 111 L104 115 M76 117 L104 121" opacity=".5"/>
+<g transform="rotate(-35 100 70)"><rect x="76" y="66" width="48" height="9" fill="#f2b84b"/><polygon points="124,66 138,70.5 124,75" fill="#f3d9b1"/><rect x="71" y="66" width="5" height="9" fill="#e07a8a"/></g>
+</svg></div>
+<nav><span class="tab on" data-v="stu">Сурагч</span><span class="tab" data-v="tea">Багш</span></nav></div>
+
+<section id="stu">
+ <div class="card" id="intro">
+  <h2>Шалгалт өгөх</h2>
+  <div class="row"><input type="text" id="nm" placeholder="Нэр"><input type="text" id="cl" placeholder="Анги (5а)" size="6"></div>
+  <div class="row"><button class="p" id="goT">Багшийн шалгалт эхлүүлэх</button><button id="goP">Өөрөө дасгал хийх</button></div>
+  <div class="note" id="tmsg"></div>
+ </div>
+ <div class="card hide" id="exam"></div>
+ <div class="card hide" id="res"></div>
+</section>
+
+<section id="tea" class="hide">
+ <div class="card noprint" id="login"><h2>Багшийн нэвтрэлт</h2><div class="row"><input type="password" id="pw" placeholder="Нууц үг"><button class="p" id="lg">Нэвтрэх</button><span class="note bad" id="lm"></span></div></div>
+ <div class="card noprint tc hide">
+  <h2>Шалгалт үүсгэх</h2>
+  <div class="row" id="topics"></div>
+  <div class="row">Нэг сэдвээс: <input type="number" id="per" value="2" min="1" max="10" style="width:70px"> даалгавар
+   <input type="text" id="ttl" placeholder="Шалгалтын нэр" value="Улсын шалгалтын бэлтгэл"></div>
+  <div class="row"><button class="p" id="gen">Үүсгэх</button><button id="pub">Сурагчдад нээх</button><button id="prt">🖨 Хэвлэх</button><span class="note" id="pmsg"></span></div>
+  <div class="row"><label class="chip"><input type="checkbox" id="key"> Хариултын түлхүүртэй хэвлэх</label></div>
+  <p class="note">«Хэвлэх» товч эсвэл Ctrl+P дарна. Хариултын түлхүүрийг сонголтоор хэвлэнэ.</p>
+ </div>
+ <div class="card pr tc hide" id="prev"></div>
+ <div class="card noprint tc hide" id="results"><h2>Сурагчдын дүн</h2><div id="rbody" class="note">Багш нэвтэрсэн үед харагдана.</div></div>
+</section>
+</main>
+<script>
+const rnd=(a,b)=>Math.floor(Math.random()*(b-a+1))+a, pick=a=>a[rnd(0,a.length-1)];
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+const G={
+"Тооны үйлдэл":()=>{const k=rnd(0,3);if(k==0){const a=rnd(1200,9800),b=rnd(1200,9800);return{q:`${a} + ${b} = ?`,a:String(a+b)}}
+ if(k==1){const a=rnd(5000,9999),b=rnd(1000,4999);return{q:`${a} − ${b} = ?`,a:String(a-b)}}
+ if(k==2){const a=rnd(12,99),b=rnd(3,9);return{q:`${a} × ${b} = ?`,a:String(a*b)}}
+ const b=rnd(3,9),c=rnd(12,99);return{q:`${b*c} ÷ ${b} = ?`,a:String(c)}},
+"Бутархай":()=>{if(Math.random()<.5){const d=pick([5,7,8,9,10,12]),a=rnd(1,d-3),b=rnd(1,d-a-1);return{q:`${a}/${d} + ${b}/${d} = ? (жишээ: 3/8)`,a:`${a+b}/${d}`}}
+ const d=pick([2,3,4,5,6]),n=rnd(1,d-1),m=rnd(2,9)*d;return{q:`${m} тооны ${n}/${d} хэд вэ?`,a:String(m/d*n)}},
+"Хувь":()=>{const p=pick([10,20,25,50,5]),n=pick([40,80,120,200,400,60]);return{q:`${n} тооны ${p}% хэд вэ?`,a:String(n*p/100)}},
+"Геометр":()=>{const a=rnd(4,25),b=rnd(3,20);return Math.random()<.5?{q:`Тэгш өнцөгтийн урт ${a} см, өргөн ${b} см. Талбай хэдэн см² вэ?`,a:String(a*b)}:{q:`Тэгш өнцөгтийн урт ${a} см, өргөн ${b} см. Периметр хэдэн см вэ?`,a:String(2*(a+b))}},
+"Хурд, хугацаа":()=>{const v=pick([40,45,60,75,80,90]),t=rnd(2,6);return Math.random()<.5?{q:`Машин цагт ${v} км хурдтай ${t} цаг явав. Хэдэн км замыг туулсан бэ?`,a:String(v*t)}:{q:`Нэг мотоциклист ${v*t} км замыг ${t} цагт туулав. Цагийн хурд хэд вэ? (км/ц)`,a:String(v)}},
+"Тэгшитгэл":()=>{const x=rnd(4,40),a=rnd(5,60);return Math.random()<.5?{q:`x + ${a} = ${x+a}. x = ?`,a:String(x)}:{q:`${a%9+2} · x = ${(a%9+2)*x}. x = ?`,a:String(x)}},
+"Хэмжих нэгж":()=>{const k=rnd(2,9);return pick([{q:`${k} км = ? м`,a:String(k*1000)},{q:`${k} кг = ? г`,a:String(k*1000)},{q:`${k} м = ? см`,a:String(k*100)},{q:`${k} цаг = ? минут`,a:String(k*60)}])},
+"Зураг, диаграм":()=>{const k=rnd(0,2),S=(w,h,b)=>`<svg viewBox="0 0 ${w} ${h}" width="${w}" style="max-width:100%;height:auto;display:block;margin:6px 0" fill="none" stroke="currentColor" stroke-width="2" font-family="sans-serif">${b}</svg>`,T=(x,y,t,m)=>`<text x="${x}" y="${y}" fill="currentColor" stroke="none" font-size="14" text-anchor="${m||'middle'}">${t}</text>`;
+ if(k==0){const a=rnd(4,12),b=rnd(2,a-1),w=60+a*12,h=40+b*12,ar=Math.random()<.5;
+  return{svg:S(w+90,h+50,`<rect x="20" y="10" width="${w}" height="${h}"/>`+T(20+w/2,h+32,a+" см")+T(w+28,10+h/2+5,b+" см","start")),q:ar?"Зурагт үзүүлсэн тэгш өнцөгтийн талбай хэдэн см² вэ?":"Зурагт үзүүлсэн тэгш өнцөгтийн периметр хэдэн см вэ?",a:String(ar?a*b:2*(a+b))}}
+ if(k==1){const N=["Дорж","Болд","Сараа","Туяа"],v=N.map(()=>rnd(2,9)*5);let b="<line x1='30' y1='150' x2='320' y2='150'/>";
+  v.forEach((x,i)=>{b+=`<rect x="${45+i*70}" y="${150-x*3}" width="40" height="${x*3}"/>`+T(65+i*70,145-x*3,x)+T(65+i*70,170,N[i])});
+  const i=rnd(0,3),j=(i+rnd(1,3))%4,sm=Math.random()<.5;
+  return{svg:S(330,180,b+T(165,14,"Уншсан номын тоо")),q:sm?`Зургаар ${N[i]} ба ${N[j]} хоёрын уншсан номын нийлбэр хэд вэ?`:"Хамгийн их ба хамгийн бага уншсан номын тооны зөрүү хэд вэ?",a:String(sm?v[i]+v[j]:Math.max(...v)-Math.min(...v))}}
+ const h=rnd(1,12),m=pick([0,5,10,15,20,25,30,35,40,45,50,55]),p=(ang,l)=>`${70+l*Math.sin(ang*Math.PI/180)}' y2='${70-l*Math.cos(ang*Math.PI/180)}`;let c="<circle cx='70' cy='70' r='64'/>";
+ for(let i=1;i<=12;i++)c+=T(70+50*Math.sin(i*Math.PI/6),75-50*Math.cos(i*Math.PI/6),i);
+ c+=`<line x1='70' y1='70' x2='${p(m*6,50)}' stroke-width='2'/><line x1='70' y1='70' x2='${p((h%12)*30+m/2,32)}' stroke-width='4'/>`;
+ return{svg:S(140,140,c),q:"Цаг хэд вэ? (жишээ нь 3:25 гэж бичнэ)",a:h+":"+String(m).padStart(2,"0")}}
+};
+const LANG=[
+ {q:"Аль үг нь нэр үг вэ?",o:["гүйх","ном","хурдан"],a:"ном"},
+ {q:"Аль үг нь үйл үг вэ?",o:["сурах","цагаан","ширээ"],a:"сурах"},
+ {q:"«Том» үгийн эсрэг утгатай үг аль нь вэ?",o:["өндөр","жижиг","урт"],a:"жижиг"},
+ {q:"«Хөх тэнгэр» үг хэллэг дэх тэмдэг нэр аль вэ?",o:["Хөх","тэнгэр","хоёулаа"],a:"Хөх"},
+ {q:"Монгол хэлний эгшиг аль вэ?",o:["б","у","т"],a:"у"},
+ {q:"Өгүүлбэр төгсгөлд ямар тэмдэг тавих вэ? «Чи хаана байна»",o:[".","?","!"],a:"?"}
+];
+const TXT=[
+ {p:"Монгол орны өмнөд хэсэгт Говь оршдог. Говьд ус цөөн тул ургамал сийрэг ургана. Гэвч тэнд тэмээ, хар сүүлт зээр, хулан зэрэг амьтан амьдардаг. Тэмээ олон өдөр ус уухгүйгээр явж чаддаг.",qs:[{q:"Говь Монгол орны аль хэсэгт оршдог вэ?",o:["Өмнөд","Хойд","Зүүн"],a:"Өмнөд"},{q:"Говьд ургамал яагаад сийрэг ургадаг вэ?",o:["Ус цөөн учраас","Хүйтэн учраас","Хөрс сайн учраас"],a:"Ус цөөн учраас"},{q:"Бичвэрт дурдсан амьтан аль нь вэ?",o:["Тэмээ","Баавгай","Бар"],a:"Тэмээ"}]},
+ {p:"Болд долоо хоног бүрийн бямба гаригт сургуулийнхаа номын санд очдог. Өнгөрсөн сард тэр гурван ном уншиж дуусгав. Хамгийн их дуртай нь байгалийн тухай нэвтэрхий толь юм. Тэрээр үүнийг найздаа ч уншуулахаар шийдэв.",qs:[{q:"Болд номын санд хэзээ очдог вэ?",o:["Бямба гаригт","Ням гаригт","Баасан гаригт"],a:"Бямба гаригт"},{q:"Болд өнгөрсөн сард хэдэн ном уншсан бэ?",o:["Гурав","Хоёр","Тав"],a:"Гурав"},{q:"Болдын хамгийн дуртай ном аль вэ?",o:["Байгалийн тухай нэвтэрхий толь","Үлгэрийн ном","Зургийн ном"],a:"Байгалийн тухай нэвтэрхий толь"}]},
+ {p:"Манай ангийнхан хавар сургуулийн хашаанд 24 мод тарив. Гурван баг тэнцүү тооны мод тарьсан бөгөөд баг бүр өдөр бүр усалгаа хийнэ. Намар мод хоёр дахин өндөр болсон байлаа.",qs:[{q:"Нийт хэдэн мод тарьсан бэ?",o:["24","12","8"],a:"24"},{q:"Баг тус бүр хэдэн мод тарьсан бэ?",o:["8","6","12"],a:"8"},{q:"Мод хэзээ тарьсан бэ?",o:["Хавар","Намар","Өвөл"],a:"Хавар"}]}
+];
+const NAT=[
+ {q:"Монгол Улс хэдэн аймагтай вэ?",o:["21","18","22"],a:"21"},
+ {q:"Усны хатуу төлөв аль вэ?",o:["Мөс","Уур","Шингэн"],a:"Мөс"},
+ {q:"Дэлхий нарыг нэг тойрч гарахад хэр хугацаа зарцуулдаг вэ?",o:["1 жил","1 сар","1 өдөр"],a:"1 жил"},
+ {q:"Ургамал фотосинтезийн үед ямар хий шингээдэг вэ?",o:["Нүүрсхүчлийн хий","Азот","Устөрөгч"],a:"Нүүрсхүчлийн хий"},
+ {q:"Биеийн цусыг судсаар шахдаг эрхтэн аль вэ?",o:["Зүрх","Уушиг","Бөөр"],a:"Зүрх"},
+ {q:"Нар аль зүгээс манддаг вэ?",o:["Зүүн","Баруун","Өмнөд"],a:"Зүүн"},
+ {q:"Аль нь сэргээгдэх эрчим хүчний эх үүсвэр вэ?",o:["Салхи","Нүүрс","Газрын тос"],a:"Салхи"}
+];
+const TOPICS=[...Object.keys(G),"Монгол хэл","Байгаль, нийгэм","Бичвэр ойлгох"];
+function mk(topic,n){const out=[];if(topic==="Бичвэр ойлгох"){const s=[...TXT].sort(()=>Math.random()-.5);for(let i=0;out.length<n||!out.length;i++){const g=s[i%s.length];g.qs.forEach(x=>out.push({t:topic,p:g.p,q:x.q,o:[...x.o].sort(()=>Math.random()-.5),a:x.a}))}return out}
+ if(topic==="Монгол хэл"||topic==="Байгаль, нийгэм"){const s=[...(topic==="Монгол хэл"?LANG:NAT)].sort(()=>Math.random()-.5);for(let i=0;i<n;i++){const x=s[i%s.length];out.push({t:topic,q:x.q,o:x.o,a:x.a})}return out}
+ const seen=new Set();for(let i=0;i<n;i++){let x,c=0;do{x=G[topic]();c++}while(seen.has(x.q)&&c<20);seen.add(x.q);out.push({t:topic,...x})}return out}
+const norm=s=>String(s).trim().replace(/\s+/g,"").replace(",",".");
+const same=(u,a)=>{u=norm(u);a=norm(a);if(u===a)return true;const x=parseFloat(u),y=parseFloat(a);return !isNaN(x)&&!/\//.test(a)&&!/[^\d.\-]/.test(u)&&x===y};
+const $=id=>document.getElementById(id);
+let qs=[],mode="",ttl="",db=null,isOwner=false,uid="",tmr,t0=0,secs=0;
+
+function qHtml(list,print){return list.map((x,i)=>`<div class="q"><div class="t">${x.t}</div>${x.p&&(!i||list[i-1].p!==x.p)?`<div class="psg">${x.p}</div>`:""}${x.svg||""}<b>${i+1}.</b> ${x.q}
+ ${x.o?x.o.map((o,j)=>print?`<span class="opt">○ ${o}</span>`:`<label class="opt"><input type="radio" name="q${i}" value="${o}"> ${o}</label>`).join(""):(print?` <span class="line"></span>`:`<div class="row"><input type="text" name="q${i}" autocomplete="off" inputmode="text" size="14"></div>`)}
+ ${print?`<div class="ans note">Хариу: ${x.a}</div>`:""}</div>`).join("")}
+
+function showExam(list,title,m){qs=list;mode=m;ttl=title;$("intro").classList.add("hide");$("res").classList.add("hide");
+ const e=$("exam");e.classList.remove("hide");e.innerHTML=`<h2>${title}</h2><div class="note" style="position:sticky;top:0;background:var(--card);padding:6px 0;z-index:5">⏱ <span id="tm">0:00</span> · Хариулсан: <span id="pg">0</span>/${list.length}</div>${qHtml(list)}<div class="row"><button class="p" id="sub">Дуусгах</button></div>`;
+ $("sub").onclick=submit;clearInterval(tmr);t0=Date.now();tmr=setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);$("tm").textContent=Math.floor(s/60)+":"+String(s%60).padStart(2,"0")},1000);e.oninput=()=>{$("pg").textContent=collect().filter(Boolean).length};scrollTo(0,0)}
+
+function collect(){return qs.map((x,i)=>{const el=document.querySelector(`[name=q${i}]:checked`)||document.querySelector(`input[name=q${i}]`);return el&&el.value||""})}
+
+async function submit(){clearInterval(tmr);secs=Math.floor((Date.now()-t0)/1000);const ans=collect();const by={};let sc=0;
+ qs.forEach((x,i)=>{const ok=same(ans[i],x.a);by[x.t]=by[x.t]||{c:0,n:0};by[x.t].n++;if(ok){by[x.t].c++;sc++}x.u=ans[i];x.ok=ok});
+ const weak=Object.keys(by).filter(t=>by[t].c/by[t].n<.7);
+ $("exam").classList.add("hide");const r=$("res");r.classList.remove("hide");
+ const pct=Math.round(sc/qs.length*100);
+ r.innerHTML=`<h2>Дүн: ${sc} / ${qs.length} (${pct}%) · ${pct>=90?"Маш сайн":pct>=70?"Сайн":pct>=50?"Дунд":"Давтах хэрэгтэй"}</h2><div class="note">Зарцуулсан хугацаа: ${Math.floor(secs/60)} мин ${secs%60} сек</div>`+Object.keys(by).map(t=>`<div style="margin:8px 0">${t}: ${by[t].c}/${by[t].n}<div class="bar"><i style="width:${by[t].c/by[t].n*100}%"></i></div></div>`).join("")
+ +(weak.length?`<p class="bad">Дахин давтах сэдэв: <b>${weak.join(", ")}</b></p><button class="p" id="rep">Алдсан сэдвээр дасгал хийх</button> `:`<p class="ok">Маш сайн! Бүх сэдвээ сайн мэдэж байна.</p>`)
+ +`<button id="again">Эхэнд буцах</button><details style="margin-top:12px"><summary>Хариултуудыг харах</summary>${qs.map((x,i)=>`<div class="q"><span class="${x.ok?"ok":"bad"}">${x.ok?"✔":"✘"}</span> ${x.q}<br><span class="note">Таны хариу: ${x.u||"—"} · Зөв: ${x.a}</span></div>`).join("")}</details><div class="note" id="smsg"></div>`;
+ if($("rep"))$("rep").onclick=()=>showExam(weak.flatMap(t=>mk(t,4)),"Алдсан сэдвийн дасгал","practice");
+ $("again").onclick=()=>{r.classList.add("hide");$("intro").classList.remove("hide")};
+ if(mode==="test"){try{const rs=await fetch("/api/results",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:$("nm").value||"Нэргүй",cls:$("cl").value||"",title:ttl,score:sc,total:qs.length,secs,by,weak,at:new Date().toISOString()})});if(!rs.ok)throw 0;$("smsg").textContent="Дүн багшид илгээгдлээ ✔"}catch(e){$("smsg").textContent="Дүнг багшид илгээж чадсангүй. Дахин оролдоно уу."}}
+ scrollTo(0,0)}
+
+$("goP").onclick=()=>{const t=TOPICS.flatMap(t=>mk(t,2));showExam(t,"Чөлөөт дасгал","practice")};
+$("goT").onclick=async()=>{if(!$("nm").value.trim()){$("tmsg").textContent="Эхлээд нэрээ бичнэ үү.";return}
+ try{const d=await (await fetch("/api/test")).json();if(!d.qs)throw 0;showExam(JSON.parse(d.qs),d.title,"test")}catch(e){$("tmsg").textContent="Багш одоогоор шалгалт нээгээгүй байна."}};
+
+// teacher
+$("topics").innerHTML=TOPICS.map(t=>`<label class="chip"><input type="checkbox" value="${t}" checked> ${t}</label>`).join("");
+let cur=[];$("key").onchange=e=>$("prev").classList.toggle("key",e.target.checked);
+function sel(){return [...document.querySelectorAll("#topics input:checked")].map(i=>i.value)}
+$("gen").onclick=()=>{const n=+$("per").value||2;cur=sel().flatMap(t=>mk(t,n));
+ $("prev").innerHTML=`<h2>${$("ttl").value}</h2><p>Нэр: <span class="line"></span> Анги: <span class="line" style="width:50px"></span> Огноо: <span class="line"></span></p>${qHtml(cur,true)}`};
+$("pub").onclick=async()=>{if(!cur.length)$("gen").click();try{const r=await fetch("/api/test",{method:"PUT",headers:{"Content-Type":"application/json","x-pass":pass},body:JSON.stringify({title:$("ttl").value,qs:JSON.stringify(cur)})});if(!r.ok)throw 0;$("pmsg").textContent="Сурагчдад нээгдлээ ✔"}catch(e){$("pmsg").textContent="Хадгалж чадсангүй. Дахин нэвтэрнэ үү."}};
+
+async function loadRes(){try{const rr=await fetch("/api/results",{headers:{"x-pass":pass}});if(!rr.ok)throw 0;const rows=(await rr.json()).sort((a,b)=>(b.at||"").localeCompare(a.at||""));
+ if(!rows.length){$("rbody").textContent="Одоогоор дүн ирээгүй байна.";return}
+ const tot={};rows.forEach(r=>Object.entries(r.by||{}).forEach(([t,v])=>{tot[t]=tot[t]||{c:0,n:0};tot[t].c+=v.c;tot[t].n+=v.n}));
+ const b=$("rbody");b.className="";b.innerHTML="";
+ const sm=document.createElement("div");sm.innerHTML="<b>Сэдвээр (бүх сурагч)</b>";Object.entries(tot).forEach(([t,v])=>{const d=document.createElement("div");d.style.margin="6px 0";d.textContent=`${t}: ${Math.round(v.c/v.n*100)}%`;d.insertAdjacentHTML("beforeend",`<div class="bar"><i style="width:${v.c/v.n*100}%"></i></div>`);sm.appendChild(d)});b.appendChild(sm);
+ const w=document.createElement("div");w.className="sc";const tb=document.createElement("table");tb.innerHTML="<tr><th>Нэр</th><th>Анги</th><th>Оноо</th><th>Хугацаа</th><th>Алдсан сэдэв</th></tr>";
+ rows.forEach(r=>{const tr=document.createElement("tr");[r.name,r.cls,`${r.score}/${r.total}`,r.secs?Math.round(r.secs/60)+" мин":"—",(r.weak||[]).join(", ")||"—"].forEach(v=>{const td=document.createElement("td");td.textContent=v;tr.appendChild(td)});tb.appendChild(tr)});
+ w.appendChild(tb);b.appendChild(w)}catch(e){$("rbody").textContent="Дүнг уншиж чадсангүй."}}
+
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===t));$("stu").classList.toggle("hide",t.dataset.v!=="stu");$("tea").classList.toggle("hide",t.dataset.v!=="tea");if(t.dataset.v==="tea"&&pass)loadRes();});
+let pass=sessionStorage.getItem("tp")||"";
+async function login(p){try{const r=await fetch("/api/login",{method:"POST",headers:{"x-pass":p}});if(!r.ok)throw 0;pass=p;sessionStorage.setItem("tp",p);$("login").classList.add("hide");document.querySelectorAll(".tc").forEach(e=>e.classList.remove("hide"));loadRes()}catch(e){$("lm").textContent="Нууц үг буруу байна.";sessionStorage.removeItem("tp")}}
+$("lg").onclick=()=>login($("pw").value);$("pw").onkeydown=e=>{if(e.key==="Enter")login($("pw").value)};if(pass)login(pass);
+$("prt").onclick=()=>{if(!cur.length)$("gen").click();print()};
+</script></body></html>
